@@ -25,4 +25,4 @@ REFERENCE: [Minitab Official Site](https://support.minitab.com/ko-kr/minitab/18/
 <br>
 SOURCE CODE: [Diet Check with Moving Average](https://github.com/GodfatherEmrys/-Java-BaseStudy/blob/master/src/study/algorithm/linear/DietCheck.java)
 <br>
-RELATION : [LINEAR FUNCTION]
+RELATION : [LINEAR FUNCTION]()
