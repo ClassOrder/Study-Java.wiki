@@ -1,5 +1,6 @@
 ## Classic
+[1].(#up)
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-[UP](#classic)
+<a name="up"/>[UP](#classic)
